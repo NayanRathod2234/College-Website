@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png" alt=""></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="./index.html">HOME</a></li>
+                    <li><a href="./about.html">ABOUT</a></li>
+                    <li><a href="./course.html">COURSE</a></li>
+                    <li><a href="./blog.html">BLOG</a></li>
+                    <li><a href="./contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+        </nav>
+
+        <h1>Our Certificate & Online Programs For 2026</h1>
+
+    </section>
+
+    <!-- blog page content -->
+    <section class="blog-content">
+        <div class="row">
+            <div class="blog-left">
+                <img src="images/certificate.jpg" alt="">
+                <h2>Our Certificate & Online Programs For 2026</h2>
+                <p>In today's fast-changing world, education must be flexible, accessible, and relevant to industry
+                    needs. Our Certificate & Online Programs for 2026 are designed to empower students, professionals,
+                    and lifelong learners with the knowledge and skills required to succeed in a competitive global
+                    environment. These programs combine academic excellence with practical learning experiences,
+                    allowing students to study at their own pace while maintaining their personal and professional
+                    commitments.</p>
+                <br>
+                <p>Our university offers a wide range of certificate and online courses across various disciplines,
+                    including Computer Science, Business Administration, Data Science, Artificial Intelligence,
+                    Commerce, Journalism, and Engineering. Each program is carefully developed by experienced faculty
+                    members and industry experts to ensure that students gain both theoretical understanding and
+                    real-world expertise.
+                </p>
+                <br>
+                <p>One of the greatest advantages of our online programs is flexibility. Students can access course
+                    materials, recorded lectures, assignments, and interactive learning resources from anywhere in the
+                    world. This enables learners to balance their education with work, family responsibilities, and
+                    other commitments without compromising the quality of their learning experience.</p>
+                <br>
+                <p>The Certificate Programs for 2026 are specifically designed to help learners enhance their
+                    professional skills and stay updated with emerging technologies and industry trends. Whether you are
+                    looking to advance your career, switch to a new field, or gain specialized knowledge, our
+                    certificate courses provide valuable credentials that can strengthen your resume and improve your
+                    career prospects.</p>
+
+                <div class="comment-box">
+                    <h3>Leave a Comment</h3>
+                    <form action="" class="comment-form">
+                        <input type="text" placeholder="Enter Name">
+                        <input type="email" placeholder="Enter Email">
+                        <textarea name="" id="" rows="5" placeholder="Your Comment"></textarea>
+                        <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+                    </form>
+                </div>
+            </div>
+            <div class="blog-right">
+                <h3>Post Categories</h3>
+                <div>
+                    <span>Business Analytics</span>
+                    <span>21</span>
+                </div>
+                <div>
+                    <span>Data Science</span>
+                    <span>28</span>
+                </div>
+                <div>
+                    <span>Machine Learning</span>
+                    <span>15</span>
+                </div>
+                <div>
+                    <span>Computer Science</span>
+                    <span>34</span>
+                </div>
+                <div>
+                    <span>AutoCAD</span>
+                    <span>42</span>
+                </div>
+                <div>
+                    <span>Journalism</span>
+                    <span>22</span>
+                </div>
+                <div>
+                    <span>Commerce</span>
+                    <span>30</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>
+            Our university is dedicated to excellence in education, research, and community engagement. <br> We inspire
+            students to think creatively, lead confidently, and make a positive impact on the world through knowledge
+            and innovation.
+        </p>
+
+        <div class="icons">
+            <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+            <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+        </div>
+
+        <p>Building tomorrow's leaders through education, research, and innovation.</p>
+    </section>
+
+    <!-- JavaScript for Toggle Menu -->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>

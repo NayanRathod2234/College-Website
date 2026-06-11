@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png" alt=""></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="./index.html">HOME</a></li>
+                    <li><a href="./about.html">ABOUT</a></li>
+                    <li><a href="./course.html">COURSE</a></li>
+                    <li><a href="./blog.html">BLOG</a></li>
+                    <li><a href="./contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+        </nav>
+
+        <h1>Our Courses</h1>
+
+    </section>
+
+    <!-- Course -->
+    <section class="course">
+        <h1>Courses We Offer</h1>
+        <p>
+            From technology and business to arts and sciences, our courses are designed to prepare students for success
+            in a rapidly changing world.
+        </p>
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>
+                    Our Intermediate programs provide students with a strong academic foundation, helping them develop
+                    essential knowledge and skills for higher education and future careers.
+                </p>
+            </div>
+
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>
+                    Our Degree programs offer in-depth learning, practical experience, and industry-relevant knowledge
+                    to prepare students for professional success in their chosen fields.
+                </p>
+            </div>
+
+            <div class="course-col">
+                <h3>Post Graduation</h3>
+                <p>
+                    Our Postgraduate programs focus on advanced studies, research opportunities, and specialized
+                    training to help students become experts and leaders in their professions.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- facilities -->
+    <section class="facilities">
+        <h1>Our Facilities</h1>
+        <p>
+            We provide state-of-the-art facilities to ensure a comfortable, productive, and enriching learning
+            experience for all students.
+        </p>
+
+        <div class="row">
+            <div class="facilities-col">
+                <img src="images/library.png" alt="">
+                <h3>World Class Library</h3>
+                <p>
+                    Our modern library offers a vast collection of books, digital resources, and quiet study spaces to
+                    support academic excellence and research.
+                </p>
+            </div>
+
+            <div class="facilities-col">
+                <img src="images/basketball.png" alt="">
+                <h3>Largest Playground</h3>
+                <p>
+                    Our spacious sports facilities encourage students to stay active, develop teamwork skills, and
+                    participate in various recreational activities.
+                </p>
+            </div>
+
+            <div class="facilities-col">
+                <img src="images/cafeteria.png" alt="">
+                <h3>Tasty and Healthy Food</h3>
+                <p>
+                    Our cafeteria serves fresh, nutritious, and delicious meals, providing students with a comfortable
+                    place to relax and socialize.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>
+            Our university is dedicated to excellence in education, research, and community engagement. <br> We inspire
+            students to think creatively, lead confidently, and make a positive impact on the world through knowledge
+            and innovation.
+        </p>
+
+        <div class="icons">
+            <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+            <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+        </div>
+
+        <p>Building tomorrow's leaders through education, research, and innovation.</p>
+    </section>
+
+    <!-- JavaScript for Toggle Menu -->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+
+
+</body>
+
+</html>
